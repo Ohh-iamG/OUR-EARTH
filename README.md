@@ -1,3 +1,12 @@
+
+
+<img width="500" height="500" alt="NATIVE" src="https://github.com/user-attachments/assets/0c403854-d9c2-46e4-a0cb-30d7abbece6f" />
+
+
+
+<img width="1800" height="9" alt="traditional stick" src="https://github.com/user-attachments/assets/8398b115-dc05-4573-a8b1-4689dc1f3809" />
+
+
 # OUR-EARTH
 “It changed when people remembered they were part of the world, not separate from it. When they remembered that every life has energy. When they remembered that sharing creates abundance.”  — The Day the World Began to Remember
 
@@ -40,12 +49,16 @@ Machine logic and corporate operations cannot execute if they create an uncompen
 
 4. Hard-Coded Guardrails & Operational Mechanics
 
+
+```
+
+```
 • Iron & Sea Doctrine™ (E-RD/IRON-SEA/2026): Reclassifies all waste streams as Nutrient Streams (Code W-01). Any unreturned material or broken closed-loop pathway is logged as a Category-1 Systemic Failure.
 • 28/3 Offline-First Protocol: Built for remote Country and off-grid sites. Edge nodes capture, compress, and cryptographically sign telemetry locally for 28 days offline, followed by a 3-day synchronization window for ledger reconciliation and Burn-On-Sync™ deletion.
 • Ethics Gate™ & Drift Guard™: Hard-coded kernel interceptors that block greenwashing, reject non-local offsets, detect seasonal reporting manipulation, and halt operations before ecological thresholds are breached.
----
 
+<img width="1800" height="9" alt="traditional stick" src="https://github.com/user-attachments/assets/77a96589-66ce-4fbe-8bef-288f95976b07" />
 
 **Organization:** EARTH—I PTY LTD (Western Australia) · **Identifiers:** ACN 698 220 692 · ABN 15 698 220 692  
-**Modules Analyzed:** CORE OS™ · LIFE OS™ (Biophysical) · INDUSTRIAL OS™ · ATMOSPHERIC OS™ · CONSTELLATION OS™ · Iron & Sea Doctrine™ (`E-RD/IRON-SEA/2026`) · Ethics Gate™ & Drift Guard™ · 100-Domain Alignment Matrix™ · Green Alignment Matrix (13 Domains) · Sovereign Environmental Ledger (SEL) · Celestial Alignment Layer™ & Earth Sync · Walking Together Protocol · Barefoot Agreement · Compliance Register (2026)  
+
 **Governance & Contact:** `support@earthi.ltd` · `legal@earthi.ltd` · © 2026 EARTH—I PTY LTD. All rights reserved.
